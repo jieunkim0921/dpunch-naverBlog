@@ -181,6 +181,13 @@
       "total": 50,
       "exposed": 45,
       "missing": 5
+    },
+    {
+      "date": "2026-11-23",
+      "checked_at": "2026-11-23 15:00 KST",
+      "total": 50,
+      "exposed": 44,
+      "missing": 6
     }
   ]
 }
