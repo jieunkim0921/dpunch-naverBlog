@@ -1,46 +1,54 @@
 {
   "blog_id": "giant7000",
   "blog_url": "https://blog.naver.com/giant7000",
-  "checked_at": "2026-11-23 15:00 KST",
+  "checked_at": "2026-11-30 15:30 KST",
   "max_rank": 100,
   "summary": {
     "total": 50,
-    "title_exposed": 44,
-    "title_missing": 6
+    "title_exposed": 43,
+    "title_missing": 7
   },
   "changes": {
-    "compared_to": "2026-11-16 14:00 KST",
+    "compared_to": "2026-11-23 15:00 KST",
     "dropped": [
       {
-        "title": "대학교홈페이지제작 운영까지 고려해야 하는 이유",
-        "link": "https://blog.naver.com/giant7000/224296343060?fromRss=true&trackingCode=rss",
-        "keyword": "대학교홈페이지제작 운영"
+        "title": "병원 홈페이지 제작 놓치기 쉬운 환자 관점은?",
+        "link": "https://blog.naver.com/giant7000/224305452348?fromRss=true&trackingCode=rss",
+        "keyword": "병원 홈페이지"
       }
     ],
     "exposed_now": [],
     "new_posts": [
       {
-        "title": "다국어 홈페이지 제작, 바우처로 지원받을 수 있을까?",
-        "link": "https://blog.naver.com/giant7000/224488125159?fromRss=true&trackingCode=rss",
-        "keyword": "다국어 홈페이지"
+        "title": "AI 검색 최적화(GEO), 홈페이지에서 뭘 바꿔야 할까?",
+        "link": "https://blog.naver.com/giant7000/224491594988?fromRss=true&trackingCode=rss",
+        "keyword": "AI 검색"
       }
     ]
   },
   "posts": [
+    {
+      "title": "AI 검색 최적화(GEO), 홈페이지에서 뭘 바꿔야 할까?",
+      "link": "https://blog.naver.com/giant7000/224491594988?fromRss=true&trackingCode=rss",
+      "keyword": "AI 검색",
+      "title_rank": 1,
+      "keyword_rank": 36,
+      "change": "new_post"
+    },
     {
       "title": "다국어 홈페이지 제작, 바우처로 지원받을 수 있을까?",
       "link": "https://blog.naver.com/giant7000/224488125159?fromRss=true&trackingCode=rss",
       "keyword": "다국어 홈페이지",
       "title_rank": 1,
       "keyword_rank": 33,
-      "change": "new_post"
+      "change": "stable"
     },
     {
       "title": "PHP 보안 취약점, 홈페이지 운영자가 확인할 3가지",
       "link": "https://blog.naver.com/giant7000/224474339111?fromRss=true&trackingCode=rss",
       "keyword": "PHP 보안",
       "title_rank": 1,
-      "keyword_rank": 77,
+      "keyword_rank": null,
       "change": "stable"
     },
     {
@@ -48,7 +56,7 @@
       "link": "https://blog.naver.com/giant7000/224459178280?fromRss=true&trackingCode=rss",
       "keyword": "인테리어 홈페이지",
       "title_rank": 1,
-      "keyword_rank": 54,
+      "keyword_rank": 52,
       "change": "stable"
     },
     {
@@ -56,7 +64,7 @@
       "link": "https://blog.naver.com/giant7000/224449082062?fromRss=true&trackingCode=rss",
       "keyword": "렌트카 창업",
       "title_rank": 1,
-      "keyword_rank": 4,
+      "keyword_rank": 3,
       "change": "stable"
     },
     {
@@ -72,15 +80,15 @@
       "link": "https://blog.naver.com/giant7000/224434146815?fromRss=true&trackingCode=rss",
       "keyword": "AI 홈페이지",
       "title_rank": 1,
-      "keyword_rank": 10,
+      "keyword_rank": 3,
       "change": "stable"
     },
     {
       "title": "맞춤형 홈페이지 제작 비용·견적·기간, 업체 고르기 전에 꼭 볼 기준",
       "link": "https://blog.naver.com/giant7000/224424527902?fromRss=true&trackingCode=rss",
       "keyword": "맞춤형 홈페이지",
-      "title_rank": 2,
-      "keyword_rank": 45,
+      "title_rank": 4,
+      "keyword_rank": 44,
       "change": "stable"
     },
     {
@@ -88,15 +96,15 @@
       "link": "https://blog.naver.com/giant7000/224420664844?fromRss=true&trackingCode=rss",
       "keyword": "중소기업 홈페이지",
       "title_rank": 1,
-      "keyword_rank": 44,
+      "keyword_rank": 42,
       "change": "stable"
     },
     {
       "title": "수출바우처 수행기관, 홈페이지 제작이라면 뭘 봐야 할까",
       "link": "https://blog.naver.com/giant7000/224389729915?fromRss=true&trackingCode=rss",
       "keyword": "수출바우처 수행기관",
-      "title_rank": 16,
-      "keyword_rank": 2,
+      "title_rank": 18,
+      "keyword_rank": null,
       "change": "stable"
     },
     {
@@ -111,8 +119,8 @@
       "title": "애견호텔 창업 준비, 홈페이지부터 만들어야 하는 이유",
       "link": "https://blog.naver.com/giant7000/224375365545?fromRss=true&trackingCode=rss",
       "keyword": "애견호텔 창업",
-      "title_rank": 1,
-      "keyword_rank": 100,
+      "title_rank": 2,
+      "keyword_rank": null,
       "change": "stable"
     },
     {
@@ -144,14 +152,14 @@
       "link": "https://blog.naver.com/giant7000/224356588078?fromRss=true&trackingCode=rss",
       "keyword": "분양홈페이지 제작비용",
       "title_rank": 3,
-      "keyword_rank": 45,
+      "keyword_rank": 47,
       "change": "stable"
     },
     {
       "title": "치과 브랜딩 홈페이지 제작 사례 | 스토리텔링 UX 설계",
       "link": "https://blog.naver.com/giant7000/224354562083?fromRss=true&trackingCode=rss",
       "keyword": "치과 브랜딩",
-      "title_rank": 22,
+      "title_rank": 24,
       "keyword_rank": null,
       "change": "stable"
     },
@@ -159,7 +167,7 @@
       "title": "어학원 홈페이지 제작 사례 | 1:1 프리미엄 브랜딩",
       "link": "https://blog.naver.com/giant7000/224348640202?fromRss=true&trackingCode=rss",
       "keyword": "어학원 홈페이지",
-      "title_rank": 28,
+      "title_rank": 34,
       "keyword_rank": null,
       "change": "stable"
     },
@@ -176,38 +184,38 @@
       "link": "https://blog.naver.com/giant7000/224345304009?fromRss=true&trackingCode=rss",
       "keyword": "스타트업 랜딩페이지",
       "title_rank": 1,
-      "keyword_rank": 26,
+      "keyword_rank": 29,
       "change": "stable"
     },
     {
       "title": "오픈마켓 탈출, 자사몰 제작 기준 3가지",
       "link": "https://blog.naver.com/giant7000/224340510441?fromRss=true&trackingCode=rss",
       "keyword": "오픈마켓 탈출",
-      "title_rank": 1,
-      "keyword_rank": 9,
+      "title_rank": 2,
+      "keyword_rank": 10,
       "change": "stable"
     },
     {
       "title": "GEO 대행사 고를 때 진짜 봐야 할 기준 3가지",
       "link": "https://blog.naver.com/giant7000/224331929221?fromRss=true&trackingCode=rss",
       "keyword": "GEO 대행사",
-      "title_rank": 2,
-      "keyword_rank": 17,
+      "title_rank": 1,
+      "keyword_rank": null,
       "change": "stable"
     },
     {
       "title": "학회·협회 홈페이지 제작, 일반 기업 사이트와 달라야 하는 이유",
       "link": "https://blog.naver.com/giant7000/224331885180?fromRss=true&trackingCode=rss",
       "keyword": "학회 협회",
-      "title_rank": 3,
-      "keyword_rank": null,
+      "title_rank": 4,
+      "keyword_rank": 5,
       "change": "stable"
     },
     {
       "title": "여행사 홈페이지 제작, 예약이 느는 구조의 조건",
       "link": "https://blog.naver.com/giant7000/224328044451?fromRss=true&trackingCode=rss",
       "keyword": "여행사 홈페이지",
-      "title_rank": 1,
+      "title_rank": 3,
       "keyword_rank": null,
       "change": "stable"
     },
@@ -224,14 +232,14 @@
       "link": "https://blog.naver.com/giant7000/224324481289?fromRss=true&trackingCode=rss",
       "keyword": "수출바우처 영문",
       "title_rank": 6,
-      "keyword_rank": 62,
+      "keyword_rank": 64,
       "change": "stable"
     },
     {
       "title": "치과 홈페이지 제작, 예약 버튼 누르게 만드는 구조 3가지",
       "link": "https://blog.naver.com/giant7000/224320923671?fromRss=true&trackingCode=rss",
       "keyword": "치과 홈페이지",
-      "title_rank": 9,
+      "title_rank": 12,
       "keyword_rank": null,
       "change": "stable"
     },
@@ -239,7 +247,7 @@
       "title": "AI 홈페이지 제작 단점 3가지, 직접 써보고 알게 된 현실",
       "link": "https://blog.naver.com/giant7000/224319026767?fromRss=true&trackingCode=rss",
       "keyword": "AI 홈페이지",
-      "title_rank": 49,
+      "title_rank": 54,
       "keyword_rank": null,
       "change": "stable"
     },
@@ -247,7 +255,7 @@
       "title": "법무사 홈페이지 제작, 업체 고르기 전 확인할 것",
       "link": "https://blog.naver.com/giant7000/224316705446?fromRss=true&trackingCode=rss",
       "keyword": "법무사 홈페이지",
-      "title_rank": 10,
+      "title_rank": 20,
       "keyword_rank": null,
       "change": "stable"
     },
@@ -255,7 +263,7 @@
       "title": "AEO 시대의 홈페이지 제작 무엇이 달라져야 할까",
       "link": "https://blog.naver.com/giant7000/224312255413?fromRss=true&trackingCode=rss",
       "keyword": "AEO 시대",
-      "title_rank": 47,
+      "title_rank": 58,
       "keyword_rank": null,
       "change": "stable"
     },
@@ -263,7 +271,7 @@
       "title": "기업 홈페이지 제작 꼭 필요한 페이지 구성 6가지",
       "link": "https://blog.naver.com/giant7000/224312224943?fromRss=true&trackingCode=rss",
       "keyword": "기업 홈페이지",
-      "title_rank": 59,
+      "title_rank": 92,
       "keyword_rank": null,
       "change": "stable"
     },
@@ -279,8 +287,8 @@
       "title": "교회 홈페이지제작 꼭 필요한 구성 요소는?",
       "link": "https://blog.naver.com/giant7000/224310279814?fromRss=true&trackingCode=rss",
       "keyword": "교회 홈페이지제작",
-      "title_rank": 1,
-      "keyword_rank": 73,
+      "title_rank": 2,
+      "keyword_rank": 84,
       "change": "stable"
     },
     {
@@ -295,7 +303,7 @@
       "title": "홈페이지 제작 업체 어떤 기준으로 선정해야 할까",
       "link": "https://blog.naver.com/giant7000/224306494623?fromRss=true&trackingCode=rss",
       "keyword": "홈페이지 제작",
-      "title_rank": 90,
+      "title_rank": 23,
       "keyword_rank": null,
       "change": "stable"
     },
@@ -303,15 +311,15 @@
       "title": "병원 홈페이지 제작 놓치기 쉬운 환자 관점은?",
       "link": "https://blog.naver.com/giant7000/224305452348?fromRss=true&trackingCode=rss",
       "keyword": "병원 홈페이지",
-      "title_rank": 28,
+      "title_rank": null,
       "keyword_rank": null,
-      "change": "stable"
+      "change": "dropped"
     },
     {
       "title": "협회 홈페이지제작 운영까지 고려해야 하는 이유",
       "link": "https://blog.naver.com/giant7000/224303591211?fromRss=true&trackingCode=rss",
       "keyword": "협회 홈페이지제작",
-      "title_rank": 8,
+      "title_rank": 68,
       "keyword_rank": null,
       "change": "stable"
     },
@@ -328,23 +336,23 @@
       "link": "https://blog.naver.com/giant7000/224296343060?fromRss=true&trackingCode=rss",
       "keyword": "대학교홈페이지제작 운영",
       "title_rank": null,
-      "keyword_rank": 100,
-      "change": "dropped"
+      "keyword_rank": null,
+      "change": "still_missing"
     },
     {
       "title": "맞춤형홈페이지제작 비용 낭비 줄이는 방법",
       "link": "https://blog.naver.com/giant7000/224296038448?fromRss=true&trackingCode=rss",
       "keyword": "맞춤형홈페이지제작 낭비",
-      "title_rank": 28,
-      "keyword_rank": 30,
+      "title_rank": 54,
+      "keyword_rank": 28,
       "change": "stable"
     },
     {
       "title": "디지털 에이전시, 디자인펀치를 소개합니다.",
       "link": "https://blog.naver.com/giant7000/224288428193?fromRss=true&trackingCode=rss",
       "keyword": "디지털 에이전시",
-      "title_rank": 31,
-      "keyword_rank": 27,
+      "title_rank": 32,
+      "keyword_rank": 41,
       "change": "stable"
     },
     {
@@ -352,14 +360,14 @@
       "link": "https://blog.naver.com/giant7000/224288190333?fromRss=true&trackingCode=rss",
       "keyword": "관광바우처 업체",
       "title_rank": 1,
-      "keyword_rank": 49,
+      "keyword_rank": 41,
       "change": "stable"
     },
     {
       "title": "병원홈페이지제작 사례 다나음 한방병원",
       "link": "https://blog.naver.com/giant7000/224281644953?fromRss=true&trackingCode=rss",
       "keyword": "병원홈페이지제작 사례",
-      "title_rank": 4,
+      "title_rank": 9,
       "keyword_rank": null,
       "change": "stable"
     },
@@ -375,7 +383,7 @@
       "title": "에이전시 홈페이지 제작 사례 비주얼 디렉터스",
       "link": "https://blog.naver.com/giant7000/224273630725?fromRss=true&trackingCode=rss",
       "keyword": "에이전시 홈페이지",
-      "title_rank": 2,
+      "title_rank": 3,
       "keyword_rank": null,
       "change": "stable"
     },
@@ -384,14 +392,14 @@
       "link": "https://blog.naver.com/giant7000/224272071962?fromRss=true&trackingCode=rss",
       "keyword": "디자인펀치 홈페이지",
       "title_rank": 1,
-      "keyword_rank": 15,
+      "keyword_rank": 16,
       "change": "stable"
     },
     {
       "title": "2026 관광바우처 수행기관 (주)디자인펀치",
       "link": "https://blog.naver.com/giant7000/224269957856?fromRss=true&trackingCode=rss",
       "keyword": "관광바우처 수행기관",
-      "title_rank": 2,
+      "title_rank": 1,
       "keyword_rank": null,
       "change": "stable"
     },
@@ -415,15 +423,7 @@
       "title": "다국어홈페이지제작 단순 번역으로 끝내면 안 되는 이유",
       "link": "https://blog.naver.com/giant7000/224252272695?fromRss=true&trackingCode=rss",
       "keyword": "다국어홈페이지제작 단순",
-      "title_rank": 22,
-      "keyword_rank": null,
-      "change": "stable"
-    },
-    {
-      "title": "대학교 연구실홈페이지제작 사례 성신여대 합성 생물학 연구소",
-      "link": "https://blog.naver.com/giant7000/224250161495?fromRss=true&trackingCode=rss",
-      "keyword": "대학교 연구실홈페이지제작",
-      "title_rank": 3,
+      "title_rank": 20,
       "keyword_rank": null,
       "change": "stable"
     }
