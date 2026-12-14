@@ -202,6 +202,13 @@
       "total": 50,
       "exposed": 43,
       "missing": 7
+    },
+    {
+      "date": "2026-12-14",
+      "checked_at": "2026-12-14 21:42 KST",
+      "total": 50,
+      "exposed": 41,
+      "missing": 9
     }
   ]
 }
